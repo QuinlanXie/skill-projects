@@ -6,3 +6,7 @@
 	path = agent-review-skills
 	url = https://github.com/QuinlanXie/agent-review-skills.git
 	branch = master
+[submodule "quinlan-blog"]
+	path = quinlan-blog
+	url = https://github.com/QuinlanXie/quinlan-blog.git
+	branch = master

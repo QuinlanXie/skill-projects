@@ -2,3 +2,7 @@
 	path = ddd-skills
 	url = https://github.com/QuinlanXie/ddd-skills.git
 	branch = master
+[submodule "agent-review-skills"]
+	path = agent-review-skills
+	url = https://github.com/QuinlanXie/agent-review-skills.git
+	branch = master

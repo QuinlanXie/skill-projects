@@ -1,0 +1,4 @@
+[submodule "ddd-skills"]
+	path = ddd-skills
+	url = https://github.com/QuinlanXie/ddd-skills.git
+	branch = master
